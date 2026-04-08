@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>🎵 Music Recommendation System</h1>
+        <p class="subtitle">Discover similar songs based on artist, album, and genre!</p>
+        
+        <div class="search-container">
+            <input type="text" id="track-input" placeholder="Type a song name..." />
+            <button id="recommend-btn">Recommend 🎧</button>
+        </div>
+        
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Finding similar songs...</p>
+        </div>
+        
+        <div id="error-message" class="hidden"></div>
+        
+        <div id="recommendations" class="hidden">
+            <h3>Similar Songs:</h3>
+            <div id="recommendation-list" class="recommendation-grid"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
